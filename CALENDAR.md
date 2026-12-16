@@ -33,3 +33,23 @@ YouTube: goes public at 11 AM ET on the date shown (uploaded private about a day
 | 27 | Tue Jan 12 | Wed Jan 13 | 14-06-two-questions-at-every-stage | Two questions at every stage of retirement | Not For Nothing |
 | 28 | Wed Jan 13 | Thu Jan 14 | 13-04-when-stocks-and-bonds-fall-together | When stocks and bonds fall together | Bodega Cat |
 | 29 | Thu Jan 14 | Fri Jan 15 | 15-07-rmds-when-you-dont-need-the-money | RMDs when you don't even need the money | Otis McMusic (looped) |
+
+## Batch 2 (videos 6, 7, 8)
+
+| Day | YouTube | Instagram | Short | Title | Music |
+|---|---|---|---|---|---|
+| 30 | Fri Jan 15 | Sat Jan 16 | 08-01-social-security-at-62-the-2032-problem | Taking Social Security at 62? Know the 2032 problem | Crimson Fly |
+| 31 | Sat Jan 16 | Sun Jan 17 | 07-01-five-years-to-pay-tax-on-purpose | 5 years when paying tax on purpose can make sense | Dark Lotus (looped) |
+| 32 | Sun Jan 17 | Mon Jan 18 | 06-01-your-rmd-doesnt-matter | Your RMD doesn't matter. Here's what does. | Not For Nothing |
+| 33 | Mon Jan 18 | Tue Jan 19 | 08-02-what-the-trustees-report-says | What the Social Security trustees report actually says | Bodega Cat |
+| 34 | Tue Jan 19 | Wed Jan 20 | 07-02-your-taxable-income-is-a-glass | Think of your taxable income as a glass | Otis McMusic (looped) |
+| 35 | Wed Jan 20 | Thu Jan 21 | 06-02-50k-rmd-20k-to-charity | A $50K RMD and $20K you already give to charity | Crimson Fly |
+| 36 | Thu Jan 21 | Fri Jan 22 | 08-03-the-assumption-under-every-calculator | The assumption under every Social Security calculator | Dark Lotus (looped) |
+| 37 | Fri Jan 22 | Sat Jan 23 | 07-03-greg-and-linda-roth-window | A hypothetical couple's Roth conversion window | Not For Nothing |
+| 38 | Sat Jan 23 | Sun Jan 24 | 06-03-how-a-qcd-works | How a qualified charitable distribution works | Bodega Cat |
+| 39 | Sun Jan 24 | Mon Jan 25 | 07-04-a-low-income-year-isnt-automatic | A low-income year isn't an automatic Roth conversion | Otis McMusic (looped) |
+| 40 | Mon Jan 25 | Tue Jan 26 | 08-04-congress-has-options | Social Security shortfall: Congress has options | Crimson Fly |
+| 41 | Tue Jan 26 | Wed Jan 27 | 06-04-which-account-should-you-give-from | Don't just ask how much to give. Ask from where. | Dark Lotus (looped) |
+| 42 | Wed Jan 27 | Thu Jan 28 | 07-05-start-with-your-timeline | Before a Roth conversion, start with your timeline | Not For Nothing |
+| 43 | Thu Jan 28 | Fri Jan 29 | 08-05-which-risk-do-you-want | 62 or 70? Ask which risk you want to take | Bodega Cat |
+| 44 | Fri Jan 29 | Sat Jan 30 | 07-06-the-window-isnt-an-age | The Roth conversion window isn't an age | Otis McMusic (looped) |
