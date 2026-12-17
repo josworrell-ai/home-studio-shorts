@@ -1,87 +1,87 @@
 # Shorts posting calendar (all batches)
 
-YouTube: uploaded private about 7 AM ET and goes public at 1 PM ET on the date shown. Instagram (@grovewealth and @grovewealthsolutions) posts the next day.
+YouTube: uploaded private about 7 AM ET and goes public at 1 PM ET on the date shown. Instagram (@grovewealth and @grovewealthsolutions) posts the same day at about 1 PM ET.
 
 | Day | YouTube | Instagram | Short | Title | Music |
 |---|---|---|---|---|---|
-| 1 | Fri Dec 18 | Sat Dec 19 | 15-01-dangerously-confident | How to be dangerously confident in retirement | Dark Lotus (looped) |
-| 2 | Sat Dec 19 | Sun Dec 20 | 11-01-if-your-spouse-died-tomorrow | If your spouse died tomorrow, what income is left? | Not For Nothing |
-| 3 | Sun Dec 20 | Mon Dec 21 | 12-01-the-market-fell-at-the-wrong-time | 30 years of saving, undone by bad timing | Bodega Cat |
-| 4 | Mon Dec 21 | Tue Dec 22 | 13-01-diversified-or-just-looks-diversified | 60/40 and still falling on both sides | Otis McMusic (looped) |
-| 5 | Tue Dec 22 | Wed Dec 23 | 14-01-5-million-and-still-worried | $5 million and still worried about running out? | Crimson Fly |
-| 6 | Wed Dec 23 | Thu Dec 24 | 11-03-the-pension-election-you-forgot | The pension decision you made years ago | Dark Lotus (looped) |
-| 7 | Thu Dec 24 | Fri Dec 25 | 12-02-a-20-percent-drop-in-year-one | A 20% drop in your first year of retirement | Not For Nothing |
-| 8 | Fri Dec 25 | Sat Dec 26 | 14-02-balance-vs-cash-flow | Your statement doesn't answer the real question | Bodega Cat |
-| 9 | Sat Dec 26 | Sun Dec 27 | 13-03-the-beach-store | The beach store lesson on diversification | Otis McMusic (looped) |
-| 10 | Sun Dec 27 | Mon Dec 28 | 11-05-the-survivor-income-dilemma | Less income, same bills, higher taxes | Crimson Fly |
-| 11 | Mon Dec 28 | Tue Dec 29 | 12-03-6-percent-becomes-7-5-percent | Same lifestyle, bigger bite of your portfolio | Dark Lotus (looped) |
-| 12 | Tue Dec 29 | Wed Dec 30 | 14-03-where-your-5-million-lives | Same $5M, very different tax situations | Not For Nothing |
-| 13 | Wed Dec 30 | Thu Dec 31 | 15-05-the-bridge-to-social-security | Retiring at 57? You need a bridge | Bodega Cat |
-| 14 | Thu Dec 31 | Fri Jan 01 | 11-04-who-runs-the-rentals | Who runs the rentals when your spouse is gone? | Otis McMusic (looped) |
-| 15 | Fri Jan 01 | Sat Jan 02 | 12-04-expensive-doesnt-mean-a-crash | An expensive market doesn't mean a crash | Crimson Fly |
-| 16 | Sat Jan 02 | Sun Jan 03 | 15-03-one-withdrawal-a-chain-reaction | One withdrawal, a chain reaction | Dark Lotus (looped) |
-| 17 | Sun Jan 03 | Mon Jan 04 | 14-05-retirement-as-a-timeline | Stop treating retirement as one big pile | Not For Nothing |
-| 18 | Mon Jan 04 | Tue Jan 05 | 13-02-correlation-in-plain-english | Correlation in plain English | Bodega Cat |
-| 19 | Tue Jan 05 | Wed Jan 06 | 12-06-does-your-plan-still-work | Nobody knows. Does your plan still work? | Otis McMusic (looped) |
-| 20 | Wed Jan 06 | Thu Jan 07 | 15-04-asset-location | It's not just what you own, it's where | Crimson Fly |
-| 21 | Thu Jan 07 | Fri Jan 08 | 11-06-your-survivor-income-checklist | 5 numbers every married couple should know | Dark Lotus (looped) |
-| 22 | Fri Jan 08 | Sat Jan 09 | 14-04-saving-vs-spending-it | Saving it was simple. Spending it isn't. | Not For Nothing |
-| 23 | Sat Jan 09 | Sun Jan 10 | 12-05-how-much-must-your-portfolio-provide | How much must your portfolio actually provide? | Bodega Cat |
-| 24 | Sun Jan 10 | Mon Jan 11 | 15-06-when-other-income-begins | When Social Security starts, the math changes | Otis McMusic (looped) |
-| 25 | Mon Jan 11 | Tue Jan 12 | 08-01-social-security-at-62-the-2032-problem | Taking Social Security at 62? Know the 2032 problem | Crimson Fly |
-| 26 | Tue Jan 12 | Wed Jan 13 | 07-01-five-years-to-pay-tax-on-purpose | 5 years when paying tax on purpose can make sense | Dark Lotus (looped) |
-| 27 | Wed Jan 13 | Thu Jan 14 | 06-01-your-rmd-doesnt-matter | Your RMD doesn't matter. Here's what does. | Not For Nothing |
-| 28 | Thu Jan 14 | Fri Jan 15 | 08-02-what-the-trustees-report-says | What the Social Security trustees report actually says | Bodega Cat |
-| 29 | Fri Jan 15 | Sat Jan 16 | 07-02-your-taxable-income-is-a-glass | Think of your taxable income as a glass | Otis McMusic (looped) |
-| 30 | Sat Jan 16 | Sun Jan 17 | 08-03-the-assumption-under-every-calculator | The assumption under every Social Security calculator | Crimson Fly |
-| 31 | Sun Jan 17 | Mon Jan 18 | 07-03-greg-and-linda-roth-window | A hypothetical couple's Roth conversion window | Dark Lotus (looped) |
-| 32 | Mon Jan 18 | Tue Jan 19 | 06-03-how-a-qcd-works | How a qualified charitable distribution works | Not For Nothing |
-| 33 | Tue Jan 19 | Wed Jan 20 | 07-04-a-low-income-year-isnt-automatic | A low-income year isn't an automatic Roth conversion | Bodega Cat |
-| 34 | Wed Jan 20 | Thu Jan 21 | 08-04-congress-has-options | Social Security shortfall: Congress has options | Otis McMusic (looped) |
-| 35 | Thu Jan 21 | Fri Jan 22 | 06-04-which-account-should-you-give-from | Don't just ask how much to give. Ask from where. | Crimson Fly |
-| 36 | Fri Jan 22 | Sat Jan 23 | 07-05-start-with-your-timeline | Before a Roth conversion, start with your timeline | Dark Lotus (looped) |
-| 37 | Sat Jan 23 | Sun Jan 24 | 08-05-which-risk-do-you-want | 62 or 70? Ask which risk you want to take | Not For Nothing |
-| 38 | Sun Jan 24 | Mon Jan 25 | 10-01-maybe-dont-leave-money-directly-to-your-kids | Maybe don't leave money directly to your kids | Bodega Cat |
-| 39 | Mon Jan 25 | Tue Jan 26 | 04-01-1-8-million-and-40-minutes | $1.8 million and a recommendation in 40 minutes | Otis McMusic (looped) |
-| 40 | Tue Jan 26 | Wed Jan 27 | 09-01-alive-but-cant-make-decisions | Still alive, but you can't make decisions | Crimson Fly |
-| 41 | Wed Jan 27 | Thu Jan 28 | 03-01-three-questions-for-your-advisor | 3 questions your financial advisor should answer | Dark Lotus (looped) |
-| 42 | Thu Jan 28 | Fri Jan 29 | 10-02-what-a-beneficiary-form-doesnt-decide | What a beneficiary form doesn't decide | Not For Nothing |
-| 43 | Fri Jan 29 | Sat Jan 30 | 01-02-tom-and-linda-need-36k | They need $36K a year. Is the IRA the answer? | Bodega Cat |
-| 44 | Sat Jan 30 | Sun Jan 31 | 04-02-the-advisor-who-started-with-the-product | The advisor who started with the product | Otis McMusic (looped) |
-| 45 | Sun Jan 31 | Mon Feb 01 | 09-02-being-his-wife-isnt-legal-authority | Being his wife isn't the same as legal authority | Crimson Fly |
-| 46 | Mon Feb 01 | Tue Feb 02 | 05-02-paul-and-his-2-million-ira | $2 million in an IRA and an RMD he doesn't need | Dark Lotus (looped) |
-| 47 | Tue Feb 02 | Wed Feb 03 | 02-02-you-become-the-messenger | Why you end up as the messenger | Not For Nothing |
-| 48 | Wed Feb 03 | Thu Feb 04 | 03-02-where-should-100k-come-from | Need $100K next year? Where should it come from? | Bodega Cat |
-| 49 | Thu Feb 04 | Fri Feb 05 | 10-03-marks-8-year-old-daughter | His daughter is 8. Who manages the money? | Otis McMusic (looped) |
-| 50 | Fri Feb 05 | Sat Feb 06 | 01-03-did-it-have-to-come-from-the-ira | Did the money have to come from the IRA? | Crimson Fly |
-| 51 | Sat Feb 06 | Sun Feb 07 | 04-03-the-advisor-who-started-with-the-person | The advisor who started with the person | Dark Lotus (looped) |
-| 52 | Sun Feb 07 | Mon Feb 08 | 09-03-the-ira-still-belongs-to-john | The IRA still belongs to him | Not For Nothing |
-| 53 | Mon Feb 08 | Tue Feb 09 | 02-03-frank-and-denise-roth-conversion | A correct Roth answer that raised their Medicare costs | Bodega Cat |
-| 54 | Tue Feb 09 | Wed Feb 10 | 03-03-the-basement-renovation | Why $100K can cost you $122K | Otis McMusic (looped) |
-| 55 | Wed Feb 10 | Thu Feb 11 | 10-04-keys-to-a-corvette | You wouldn't hand an 18-year-old the keys to a Corvette | Crimson Fly |
-| 56 | Thu Feb 11 | Fri Feb 12 | 01-04-every-decision-touches-something-else | Every retirement decision touches something else | Dark Lotus (looped) |
-| 57 | Fri Feb 12 | Sat Feb 13 | 04-04-what-are-they-asking-who-is-helping | What should your advisor ask you first? | Not For Nothing |
-| 58 | Sat Feb 13 | Sun Feb 14 | 09-04-this-isnt-a-money-problem | This isn't a money problem | Bodega Cat |
-| 59 | Sun Feb 14 | Mon Feb 15 | 05-04-the-tax-planning-window | The retirement tax planning window | Otis McMusic (looped) |
-| 60 | Mon Feb 15 | Tue Feb 16 | 10-05-how-a-trust-can-help | How a trust can give you more control | Crimson Fly |
-| 61 | Tue Feb 16 | Wed Feb 17 | 04-05-how-do-they-get-paid | Ask your advisor how they get paid | Dark Lotus (looped) |
-| 62 | Wed Feb 17 | Thu Feb 18 | 09-05-enough-money-vs-a-plan | Enough money vs. a plan to pay for care | Not For Nothing |
-| 63 | Thu Feb 18 | Fri Feb 19 | 05-05-a-roth-conversion-in-the-window | Use the window for a Roth conversion | Bodega Cat |
-| 64 | Fri Feb 19 | Sat Feb 20 | 02-05-one-calculation-vs-the-full-picture | One calculation vs. the full picture | Otis McMusic (looped) |
-| 65 | Sat Feb 20 | Sun Feb 21 | 03-05-what-happens-if-something-happens-to-you | What happens to my plan if something happens to you? | Crimson Fly |
-| 66 | Sun Feb 21 | Mon Feb 22 | 10-06-who-gets-it-vs-how-they-inherit | Who gets it vs. how they inherit it | Dark Lotus (looped) |
-| 67 | Mon Feb 22 | Tue Feb 23 | 09-06-three-ways-to-pay-for-care | Three ways to pay for long-term care | Not For Nothing |
-| 68 | Tue Feb 23 | Wed Feb 24 | 05-06-two-jobs-at-once | Two jobs at once in your tax planning window | Bodega Cat |
-| 69 | Wed Feb 24 | Thu Feb 25 | 02-06-good-advice-in-isolation | Good advice in isolation can still go wrong | Otis McMusic (looped) |
-| 70 | Thu Feb 25 | Fri Feb 26 | 03-06-what-makes-you-a-fiduciary | What actually makes your advisor a fiduciary? | Crimson Fly |
-| 71 | Fri Feb 26 | Sat Feb 27 | vsl-01-your-income-wont-take-care-of-itself | Your retirement income won't take care of itself | Dark Lotus (looped) |
-| 72 | Sat Feb 27 | Sun Feb 28 | vsl-02-a-3-percent-withdrawal-is-not-a-plan | $3 million and a 3% withdrawal. Is that a plan? | Not For Nothing |
-| 73 | Sun Feb 28 | Mon Mar 1 | vsl-03-market-drops-in-year-one | What if the market drops 20% in your first year of retirement? | Bodega Cat |
-| 74 | Mon Mar 1 | Tue Mar 2 | vsl-04-how-much-risk-is-the-wrong-question | "How much risk should I take?" is the wrong question | Otis McMusic (looped) |
-| 75 | Tue Mar 2 | Wed Mar 3 | vsl-05-20000-of-taxable-income-you-didnt-need | $20,000 of taxable income you didn't even need | Crimson Fly |
-| 76 | Wed Mar 3 | Thu Mar 4 | vsl-06-same-investments-different-tax-bill | Same investments, same allocation, different tax bill | Dark Lotus (looped) |
-| 77 | Thu Mar 4 | Fri Mar 5 | vsl-07-why-pay-more-tax-on-purpose | Why would anyone pay more tax on purpose? | Not For Nothing |
-| 78 | Fri Mar 5 | Sat Mar 6 | vsl-08-the-risk-your-portfolio-cant-see | The risk your investment plan can't see | Bodega Cat |
-| 79 | Sat Mar 6 | Sun Mar 7 | vsl-09-your-will-doesnt-control-your-ira | Your will may not control your IRA | Otis McMusic (looped) |
-| 80 | Sun Mar 7 | Mon Mar 8 | vsl-10-having-money-vs-authority | Having money vs. having the authority to manage it | Crimson Fly |
-| 81 | Mon Mar 8 | Tue Mar 9 | vsl-11-who-makes-it-work-together | Great advisor, great CPA, great attorney. Who connects them? | Dark Lotus (looped) |
+| 1 | Fri Dec 18 | Fri Dec 18 | 15-01-dangerously-confident | How to be dangerously confident in retirement | Dark Lotus (looped) |
+| 2 | Sat Dec 19 | Sat Dec 19 | 11-01-if-your-spouse-died-tomorrow | If your spouse died tomorrow, what income is left? | Not For Nothing |
+| 3 | Sun Dec 20 | Sun Dec 20 | 12-01-the-market-fell-at-the-wrong-time | 30 years of saving, undone by bad timing | Bodega Cat |
+| 4 | Mon Dec 21 | Mon Dec 21 | 13-01-diversified-or-just-looks-diversified | 60/40 and still falling on both sides | Otis McMusic (looped) |
+| 5 | Tue Dec 22 | Tue Dec 22 | 14-01-5-million-and-still-worried | $5 million and still worried about running out? | Crimson Fly |
+| 6 | Wed Dec 23 | Wed Dec 23 | 11-03-the-pension-election-you-forgot | The pension decision you made years ago | Dark Lotus (looped) |
+| 7 | Thu Dec 24 | Thu Dec 24 | 12-02-a-20-percent-drop-in-year-one | A 20% drop in your first year of retirement | Not For Nothing |
+| 8 | Fri Dec 25 | Fri Dec 25 | 14-02-balance-vs-cash-flow | Your statement doesn't answer the real question | Bodega Cat |
+| 9 | Sat Dec 26 | Sat Dec 26 | 13-03-the-beach-store | The beach store lesson on diversification | Otis McMusic (looped) |
+| 10 | Sun Dec 27 | Sun Dec 27 | 11-05-the-survivor-income-dilemma | Less income, same bills, higher taxes | Crimson Fly |
+| 11 | Mon Dec 28 | Mon Dec 28 | 12-03-6-percent-becomes-7-5-percent | Same lifestyle, bigger bite of your portfolio | Dark Lotus (looped) |
+| 12 | Tue Dec 29 | Tue Dec 29 | 14-03-where-your-5-million-lives | Same $5M, very different tax situations | Not For Nothing |
+| 13 | Wed Dec 30 | Wed Dec 30 | 15-05-the-bridge-to-social-security | Retiring at 57? You need a bridge | Bodega Cat |
+| 14 | Thu Dec 31 | Thu Dec 31 | 11-04-who-runs-the-rentals | Who runs the rentals when your spouse is gone? | Otis McMusic (looped) |
+| 15 | Fri Jan 01 | Fri Jan 01 | 12-04-expensive-doesnt-mean-a-crash | An expensive market doesn't mean a crash | Crimson Fly |
+| 16 | Sat Jan 02 | Sat Jan 02 | 15-03-one-withdrawal-a-chain-reaction | One withdrawal, a chain reaction | Dark Lotus (looped) |
+| 17 | Sun Jan 03 | Sun Jan 03 | 14-05-retirement-as-a-timeline | Stop treating retirement as one big pile | Not For Nothing |
+| 18 | Mon Jan 04 | Mon Jan 04 | 13-02-correlation-in-plain-english | Correlation in plain English | Bodega Cat |
+| 19 | Tue Jan 05 | Tue Jan 05 | 12-06-does-your-plan-still-work | Nobody knows. Does your plan still work? | Otis McMusic (looped) |
+| 20 | Wed Jan 06 | Wed Jan 06 | 15-04-asset-location | It's not just what you own, it's where | Crimson Fly |
+| 21 | Thu Jan 07 | Thu Jan 07 | 11-06-your-survivor-income-checklist | 5 numbers every married couple should know | Dark Lotus (looped) |
+| 22 | Fri Jan 08 | Fri Jan 08 | 14-04-saving-vs-spending-it | Saving it was simple. Spending it isn't. | Not For Nothing |
+| 23 | Sat Jan 09 | Sat Jan 09 | 12-05-how-much-must-your-portfolio-provide | How much must your portfolio actually provide? | Bodega Cat |
+| 24 | Sun Jan 10 | Sun Jan 10 | 15-06-when-other-income-begins | When Social Security starts, the math changes | Otis McMusic (looped) |
+| 25 | Mon Jan 11 | Mon Jan 11 | 08-01-social-security-at-62-the-2032-problem | Taking Social Security at 62? Know the 2032 problem | Crimson Fly |
+| 26 | Tue Jan 12 | Tue Jan 12 | 07-01-five-years-to-pay-tax-on-purpose | 5 years when paying tax on purpose can make sense | Dark Lotus (looped) |
+| 27 | Wed Jan 13 | Wed Jan 13 | 06-01-your-rmd-doesnt-matter | Your RMD doesn't matter. Here's what does. | Not For Nothing |
+| 28 | Thu Jan 14 | Thu Jan 14 | 08-02-what-the-trustees-report-says | What the Social Security trustees report actually says | Bodega Cat |
+| 29 | Fri Jan 15 | Fri Jan 15 | 07-02-your-taxable-income-is-a-glass | Think of your taxable income as a glass | Otis McMusic (looped) |
+| 30 | Sat Jan 16 | Sat Jan 16 | 08-03-the-assumption-under-every-calculator | The assumption under every Social Security calculator | Crimson Fly |
+| 31 | Sun Jan 17 | Sun Jan 17 | 07-03-greg-and-linda-roth-window | A hypothetical couple's Roth conversion window | Dark Lotus (looped) |
+| 32 | Mon Jan 18 | Mon Jan 18 | 06-03-how-a-qcd-works | How a qualified charitable distribution works | Not For Nothing |
+| 33 | Tue Jan 19 | Tue Jan 19 | 07-04-a-low-income-year-isnt-automatic | A low-income year isn't an automatic Roth conversion | Bodega Cat |
+| 34 | Wed Jan 20 | Wed Jan 20 | 08-04-congress-has-options | Social Security shortfall: Congress has options | Otis McMusic (looped) |
+| 35 | Thu Jan 21 | Thu Jan 21 | 06-04-which-account-should-you-give-from | Don't just ask how much to give. Ask from where. | Crimson Fly |
+| 36 | Fri Jan 22 | Fri Jan 22 | 07-05-start-with-your-timeline | Before a Roth conversion, start with your timeline | Dark Lotus (looped) |
+| 37 | Sat Jan 23 | Sat Jan 23 | 08-05-which-risk-do-you-want | 62 or 70? Ask which risk you want to take | Not For Nothing |
+| 38 | Sun Jan 24 | Sun Jan 24 | 10-01-maybe-dont-leave-money-directly-to-your-kids | Maybe don't leave money directly to your kids | Bodega Cat |
+| 39 | Mon Jan 25 | Mon Jan 25 | 04-01-1-8-million-and-40-minutes | $1.8 million and a recommendation in 40 minutes | Otis McMusic (looped) |
+| 40 | Tue Jan 26 | Tue Jan 26 | 09-01-alive-but-cant-make-decisions | Still alive, but you can't make decisions | Crimson Fly |
+| 41 | Wed Jan 27 | Wed Jan 27 | 03-01-three-questions-for-your-advisor | 3 questions your financial advisor should answer | Dark Lotus (looped) |
+| 42 | Thu Jan 28 | Thu Jan 28 | 10-02-what-a-beneficiary-form-doesnt-decide | What a beneficiary form doesn't decide | Not For Nothing |
+| 43 | Fri Jan 29 | Fri Jan 29 | 01-02-tom-and-linda-need-36k | They need $36K a year. Is the IRA the answer? | Bodega Cat |
+| 44 | Sat Jan 30 | Sat Jan 30 | 04-02-the-advisor-who-started-with-the-product | The advisor who started with the product | Otis McMusic (looped) |
+| 45 | Sun Jan 31 | Sun Jan 31 | 09-02-being-his-wife-isnt-legal-authority | Being his wife isn't the same as legal authority | Crimson Fly |
+| 46 | Mon Feb 01 | Mon Feb 01 | 05-02-paul-and-his-2-million-ira | $2 million in an IRA and an RMD he doesn't need | Dark Lotus (looped) |
+| 47 | Tue Feb 02 | Tue Feb 02 | 02-02-you-become-the-messenger | Why you end up as the messenger | Not For Nothing |
+| 48 | Wed Feb 03 | Wed Feb 03 | 03-02-where-should-100k-come-from | Need $100K next year? Where should it come from? | Bodega Cat |
+| 49 | Thu Feb 04 | Thu Feb 04 | 10-03-marks-8-year-old-daughter | His daughter is 8. Who manages the money? | Otis McMusic (looped) |
+| 50 | Fri Feb 05 | Fri Feb 05 | 01-03-did-it-have-to-come-from-the-ira | Did the money have to come from the IRA? | Crimson Fly |
+| 51 | Sat Feb 06 | Sat Feb 06 | 04-03-the-advisor-who-started-with-the-person | The advisor who started with the person | Dark Lotus (looped) |
+| 52 | Sun Feb 07 | Sun Feb 07 | 09-03-the-ira-still-belongs-to-john | The IRA still belongs to him | Not For Nothing |
+| 53 | Mon Feb 08 | Mon Feb 08 | 02-03-frank-and-denise-roth-conversion | A correct Roth answer that raised their Medicare costs | Bodega Cat |
+| 54 | Tue Feb 09 | Tue Feb 09 | 03-03-the-basement-renovation | Why $100K can cost you $122K | Otis McMusic (looped) |
+| 55 | Wed Feb 10 | Wed Feb 10 | 10-04-keys-to-a-corvette | You wouldn't hand an 18-year-old the keys to a Corvette | Crimson Fly |
+| 56 | Thu Feb 11 | Thu Feb 11 | 01-04-every-decision-touches-something-else | Every retirement decision touches something else | Dark Lotus (looped) |
+| 57 | Fri Feb 12 | Fri Feb 12 | 04-04-what-are-they-asking-who-is-helping | What should your advisor ask you first? | Not For Nothing |
+| 58 | Sat Feb 13 | Sat Feb 13 | 09-04-this-isnt-a-money-problem | This isn't a money problem | Bodega Cat |
+| 59 | Sun Feb 14 | Sun Feb 14 | 05-04-the-tax-planning-window | The retirement tax planning window | Otis McMusic (looped) |
+| 60 | Mon Feb 15 | Mon Feb 15 | 10-05-how-a-trust-can-help | How a trust can give you more control | Crimson Fly |
+| 61 | Tue Feb 16 | Tue Feb 16 | 04-05-how-do-they-get-paid | Ask your advisor how they get paid | Dark Lotus (looped) |
+| 62 | Wed Feb 17 | Wed Feb 17 | 09-05-enough-money-vs-a-plan | Enough money vs. a plan to pay for care | Not For Nothing |
+| 63 | Thu Feb 18 | Thu Feb 18 | 05-05-a-roth-conversion-in-the-window | Use the window for a Roth conversion | Bodega Cat |
+| 64 | Fri Feb 19 | Fri Feb 19 | 02-05-one-calculation-vs-the-full-picture | One calculation vs. the full picture | Otis McMusic (looped) |
+| 65 | Sat Feb 20 | Sat Feb 20 | 03-05-what-happens-if-something-happens-to-you | What happens to my plan if something happens to you? | Crimson Fly |
+| 66 | Sun Feb 21 | Sun Feb 21 | 10-06-who-gets-it-vs-how-they-inherit | Who gets it vs. how they inherit it | Dark Lotus (looped) |
+| 67 | Mon Feb 22 | Mon Feb 22 | 09-06-three-ways-to-pay-for-care | Three ways to pay for long-term care | Not For Nothing |
+| 68 | Tue Feb 23 | Tue Feb 23 | 05-06-two-jobs-at-once | Two jobs at once in your tax planning window | Bodega Cat |
+| 69 | Wed Feb 24 | Wed Feb 24 | 02-06-good-advice-in-isolation | Good advice in isolation can still go wrong | Otis McMusic (looped) |
+| 70 | Thu Feb 25 | Thu Feb 25 | 03-06-what-makes-you-a-fiduciary | What actually makes your advisor a fiduciary? | Crimson Fly |
+| 71 | Fri Feb 26 | Fri Feb 26 | vsl-01-your-income-wont-take-care-of-itself | Your retirement income won't take care of itself | Dark Lotus (looped) |
+| 72 | Sat Feb 27 | Sat Feb 27 | vsl-02-a-3-percent-withdrawal-is-not-a-plan | $3 million and a 3% withdrawal. Is that a plan? | Not For Nothing |
+| 73 | Sun Feb 28 | Sun Feb 28 | vsl-03-market-drops-in-year-one | What if the market drops 20% in your first year of retirement? | Bodega Cat |
+| 74 | Mon Mar 1 | Mon Mar 1 | vsl-04-how-much-risk-is-the-wrong-question | "How much risk should I take?" is the wrong question | Otis McMusic (looped) |
+| 75 | Tue Mar 2 | Tue Mar 2 | vsl-05-20000-of-taxable-income-you-didnt-need | $20,000 of taxable income you didn't even need | Crimson Fly |
+| 76 | Wed Mar 3 | Wed Mar 3 | vsl-06-same-investments-different-tax-bill | Same investments, same allocation, different tax bill | Dark Lotus (looped) |
+| 77 | Thu Mar 4 | Thu Mar 4 | vsl-07-why-pay-more-tax-on-purpose | Why would anyone pay more tax on purpose? | Not For Nothing |
+| 78 | Fri Mar 5 | Fri Mar 5 | vsl-08-the-risk-your-portfolio-cant-see | The risk your investment plan can't see | Bodega Cat |
+| 79 | Sat Mar 6 | Sat Mar 6 | vsl-09-your-will-doesnt-control-your-ira | Your will may not control your IRA | Otis McMusic (looped) |
+| 80 | Sun Mar 7 | Sun Mar 7 | vsl-10-having-money-vs-authority | Having money vs. having the authority to manage it | Crimson Fly |
+| 81 | Mon Mar 8 | Mon Mar 8 | vsl-11-who-makes-it-work-together | Great advisor, great CPA, great attorney. Who connects them? | Dark Lotus (looped) |
