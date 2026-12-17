@@ -1,6 +1,6 @@
 # Shorts posting calendar (all batches)
 
-YouTube goes public at 7 AM ET on the date shown (uploaded private the day before). Instagram (@grovewealth and @grovewealthsolutions) posts the next day.
+YouTube: uploaded private about 7 AM ET and goes public at 1 PM ET on the date shown. Instagram (@grovewealth and @grovewealthsolutions) posts the next day.
 
 | Day | YouTube | Instagram | Short | Title | Music |
 |---|---|---|---|---|---|
