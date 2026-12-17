@@ -4,7 +4,7 @@ YouTube goes public at 11 AM ET on the date shown (uploaded private the day befo
 
 | Day | YouTube | Instagram | Short | Title | Music |
 |---|---|---|---|---|---|
-| 1 | Fri Dec 18 | Sat Dec 19 | 15-01-dangerously-confident | How to be dangerously confident in retirement | Crimson Fly |
+| 1 | Fri Dec 18 | Sat Dec 19 | 15-01-dangerously-confident | How to be dangerously confident in retirement | Dark Lotus (looped) |
 | 2 | Sat Dec 19 | Sun Dec 20 | 11-01-if-your-spouse-died-tomorrow | If your spouse died tomorrow, what income is left? | Not For Nothing |
 | 3 | Sun Dec 20 | Mon Dec 21 | 12-01-the-market-fell-at-the-wrong-time | 30 years of saving, undone by bad timing | Bodega Cat |
 | 4 | Mon Dec 21 | Tue Dec 22 | 13-01-diversified-or-just-looks-diversified | 60/40 and still falling on both sides | Otis McMusic (looped) |
