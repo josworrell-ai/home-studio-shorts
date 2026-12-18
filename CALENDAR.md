@@ -85,3 +85,4 @@ YouTube: uploaded private about 7 AM ET and goes public at 1 PM ET on the date s
 | 79 | Fri Mar 5 | Fri Mar 5 | vsl-09-your-will-doesnt-control-your-ira | Your will may not control your IRA | Otis McMusic (looped) |
 | 80 | Sat Mar 6 | Sat Mar 6 | vsl-10-having-money-vs-authority | Having money vs. having the authority to manage it | Crimson Fly |
 | 81 | Sun Mar 7 | Sun Mar 7 | vsl-11-who-makes-it-work-together | Great advisor, great CPA, great attorney. Who connects them? | Dark Lotus (looped) |
+| 82 | Mon Mar 8 | Mon Mar 8 | 82-three-mistakes-what-else-does-this-decision-affect | The question most retirement decisions skip | (ad audio) |
