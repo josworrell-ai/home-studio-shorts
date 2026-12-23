@@ -74,15 +74,15 @@ YouTube: uploaded private about 7 AM ET and goes public at 1 PM ET on the date s
 | 68 | Mon Feb 22 | Mon Feb 22 | 05-06-two-jobs-at-once | Two jobs at once in your tax planning window | Bodega Cat |
 | 69 | Tue Feb 23 | Tue Feb 23 | 02-06-good-advice-in-isolation | Good advice in isolation can still go wrong | Otis McMusic (looped) |
 | 70 | Wed Feb 24 | Wed Feb 24 | 03-06-what-makes-you-a-fiduciary | What actually makes your advisor a fiduciary? | Crimson Fly |
-| 71 | Thu Feb 25 | Thu Feb 25 | vsl-01-your-income-wont-take-care-of-itself | Your retirement income won't take care of itself | Dark Lotus (looped) |
-| 72 | Fri Feb 26 | Fri Feb 26 | vsl-02-a-3-percent-withdrawal-is-not-a-plan | $3 million and a 3% withdrawal. Is that a plan? | Not For Nothing |
-| 73 | Sat Feb 27 | Sat Feb 27 | vsl-03-market-drops-in-year-one | What if the market drops 20% in your first year of retirement? | Bodega Cat |
-| 74 | Sun Feb 28 | Sun Feb 28 | vsl-04-how-much-risk-is-the-wrong-question | "How much risk should I take?" is the wrong question | Otis McMusic (looped) |
-| 75 | Mon Mar 1 | Mon Mar 1 | vsl-05-20000-of-taxable-income-you-didnt-need | $20,000 of taxable income you didn't even need | Crimson Fly |
-| 76 | Tue Mar 2 | Tue Mar 2 | vsl-06-same-investments-different-tax-bill | Same investments, same allocation, different tax bill | Dark Lotus (looped) |
-| 77 | Wed Mar 3 | Wed Mar 3 | vsl-07-why-pay-more-tax-on-purpose | Why would anyone pay more tax on purpose? | Not For Nothing |
-| 78 | Thu Mar 4 | Thu Mar 4 | vsl-08-the-risk-your-portfolio-cant-see | The risk your investment plan can't see | Bodega Cat |
-| 79 | Fri Mar 5 | Fri Mar 5 | vsl-09-your-will-doesnt-control-your-ira | Your will may not control your IRA | Otis McMusic (looped) |
-| 80 | Sat Mar 6 | Sat Mar 6 | vsl-10-having-money-vs-authority | Having money vs. having the authority to manage it | Crimson Fly |
-| 81 | Sun Mar 7 | Sun Mar 7 | vsl-11-who-makes-it-work-together | Great advisor, great CPA, great attorney. Who connects them? | Dark Lotus (looped) |
+| 71 | Thu Feb 25 | Thu Feb 25 | vsl-01-your-income-wont-take-care-of-itself | Your retirement income won't take care of itself | VSL's own soundtrack (no added music) |
+| 72 | Fri Feb 26 | Fri Feb 26 | vsl-02-a-3-percent-withdrawal-is-not-a-plan | $3 million and a 3% withdrawal. Is that a plan? | VSL's own soundtrack (no added music) |
+| 73 | Sat Feb 27 | Sat Feb 27 | vsl-03-market-drops-in-year-one | What if the market drops 20% in your first year of retirement? | VSL's own soundtrack (no added music) |
+| 74 | Sun Feb 28 | Sun Feb 28 | vsl-04-how-much-risk-is-the-wrong-question | "How much risk should I take?" is the wrong question | VSL's own soundtrack (no added music) |
+| 75 | Mon Mar 1 | Mon Mar 1 | vsl-05-20000-of-taxable-income-you-didnt-need | $20,000 of taxable income you didn't even need | VSL's own soundtrack (no added music) |
+| 76 | Tue Mar 2 | Tue Mar 2 | vsl-06-same-investments-different-tax-bill | Same investments, same allocation, different tax bill | VSL's own soundtrack (no added music) |
+| 77 | Wed Mar 3 | Wed Mar 3 | vsl-07-why-pay-more-tax-on-purpose | Why would anyone pay more tax on purpose? | VSL's own soundtrack (no added music) |
+| 78 | Thu Mar 4 | Thu Mar 4 | vsl-08-the-risk-your-portfolio-cant-see | The risk your investment plan can't see | VSL's own soundtrack (no added music) |
+| 79 | Fri Mar 5 | Fri Mar 5 | vsl-09-your-will-doesnt-control-your-ira | Your will may not control your IRA | VSL's own soundtrack (no added music) |
+| 80 | Sat Mar 6 | Sat Mar 6 | vsl-10-having-money-vs-authority | Having money vs. having the authority to manage it | VSL's own soundtrack (no added music) |
+| 81 | Sun Mar 7 | Sun Mar 7 | vsl-11-who-makes-it-work-together | Great advisor, great CPA, great attorney. Who connects them? | VSL's own soundtrack (no added music) |
 | 82 | Mon Mar 8 | Mon Mar 8 | 82-three-mistakes-what-else-does-this-decision-affect | The question most retirement decisions skip | (ad audio) |
